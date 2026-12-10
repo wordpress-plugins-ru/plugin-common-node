@@ -1,7 +1,7 @@
-const fs = require("fs");
-const path = require("path");
+"use strict";
 
-// eslint-disable-next-line import/no-dynamic-require
+const fs = require("node:fs");
+const path = require("node:path");
 const { version } = require(path.normalize(`${process.cwd()}/package.json`));
 
 const pluginHtmlDescriptionFile = path.normalize(
@@ -9,9 +9,7 @@ const pluginHtmlDescriptionFile = path.normalize(
 );
 
 if (!fs.existsSync(pluginHtmlDescriptionFile)) {
-  console.error("error! plugin changelog file not found.");
-
-  process.exit(1);
+  throw new Error("error! plugin changelog file not found.");
 }
 
 const data = fs.readFileSync(pluginHtmlDescriptionFile).toString();

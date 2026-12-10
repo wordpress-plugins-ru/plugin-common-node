@@ -1,10 +1,10 @@
 {
-  "name": "itgalaxy-plugin-common-node",
+  "name": "plugin-common-node",
   "version": "1.2.8",
-  "homepage": "https://github.com/itgalaxy/plugin-common-node",
+  "homepage": "https://github.com/wordpress-plugins-ru/plugin-common-node",
   "repository": {
     "type": "git",
-    "url": "https://github.com/itgalaxy/plugin-common-node.git"
+    "url": "https://github.com/wordpress-plugins-ru/plugin-common-node.git"
   },
   "license": "MIT",
   "author": "drabodan",
@@ -18,30 +18,30 @@
     "security": "npm audit"
   },
   "dependencies": {
-    "@babel/preset-env": "8.0.7",
-    "@commitlint/cli": "21.2.4",
-    "@commitlint/config-conventional": "21.2.4",
-    "@rollup/plugin-inject": "5.0.5",
-    "@webpack-contrib/eslint-config-webpack": "3.0.0",
+    "@babel/preset-env": "8.1.5",
+    "@commitlint/cli": "21.3.0",
+    "@commitlint/config-conventional": "21.3.0",
+    "@rollup/plugin-inject": "5.1.0",
+    "eslint-config-webpack": "5.1.1",
     "archiver": "8.0.0",
     "cross-env": "10.1.0",
     "diff": "9.0.0",
-    "eslint": "8.57.1",
-    "eslint-config-prettier": "9.1.0",
-    "eslint-plugin-import": "2.32.0",
+    "eslint": "10.16.0",
+    "eslint-config-prettier": "10.2.0",
+    "eslint-plugin-import-x": "4.19.0",
     "husky": "9.1.7",
-    "jquery": "3.7.1",
+    "jquery": "3.8.0",
     "jquery-ui-bundle": "1.12.1-migrate",
-    "lint-staged": "17.6.0",
+    "lint-staged": "17.7.0",
     "lodash": "4.18.1",
     "npm-run-all": "4.1.5",
-    "prettier": "3.9.10",
+    "prettier": "3.10.2",
     "standard-version": "9.5.0",
     "toastr": "2.1.4",
-    "vite": "8.3.6",
+    "vite": "8.4.2",
     "vite-plugin-css-injected-by-js": "5.0.3"
   },
   "engines": {
-    "node": ">= 24.12.0"
+    "node": ">= 24.15.0"
   }
 }

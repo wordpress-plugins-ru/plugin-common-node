@@ -1,14 +1,14 @@
-const fs = require("fs");
-const path = require("path");
+"use strict";
+
+const fs = require("node:fs");
+const path = require("node:path");
 
 const pluginHtmlDescriptionFile = path.normalize(
   `${process.cwd()}/our-store/changelog.html`,
 );
 
 if (!fs.existsSync(pluginHtmlDescriptionFile)) {
-  console.error("error! plugin changelog file not found.");
-
-  process.exit(1);
+  throw new Error("error! plugin changelog file not found.");
 }
 
 const data = fs.readFileSync(pluginHtmlDescriptionFile).toString();
